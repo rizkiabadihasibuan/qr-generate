@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS qr_generator_db;
+USE qr_generator_db;
+
+CREATE TABLE IF NOT EXISTS qr_codes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(150) NULL,
+    content TEXT NOT NULL,
+    qr_image LONGTEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
